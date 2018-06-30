@@ -37,7 +37,7 @@
 
 ## 다운로드
 
-*이 링크의 버전은 최신 버전이 아닐 수 있으니, 가급적이면 [이쪽](http://thelokis.egloos.com/)을 이용해주세요.
+* 이 링크의 버전은 최신 버전이 아닐 수 있으니, 가급적이면 [이쪽](http://thelokis.egloos.com/)을 이용해주세요.
 
 [ver. 3.1.2_KRTL_R2 (2018/06/30)](https://drive.google.com/open?id=13HEOLv5XBH-x230LN-4-zvtGeDrfrNMU)  
 
