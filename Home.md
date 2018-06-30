@@ -66,3 +66,9 @@
 
 
 * 개발자: [Andante](https://twitter.com/andanteyk)
+
+
+
+
+
+한글번역 허가를 해주신 Andante님께 감사드립니다.
