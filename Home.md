@@ -4,7 +4,7 @@
 
 ## 뷰어 기능
 
-![](https://github.com/TheLokis/ElectronicObserver/wiki/media/wikimain1.png)
+![](https://github.com/TheLokis/ElectronicObserver/Wiki/media/wikimain1.png)
 
 각 창은 기본적으론 분리되있지만, 자유롭게 각 탭에 도킹하는 등 레이아웃의 자유로운 편집이 가능합니다.
 아래에서는 간단히 설명하므로, 자세한 사항은 Wiki를 참조해주세요.
